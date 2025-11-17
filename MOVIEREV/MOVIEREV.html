@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOVIEREV</title>
+  
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="MOVIEREV.css">
+</head>
+<body>
+  <div class="navbar">
+    <h1>MOVIEREV</h1>
+  </div>
+
+  <div class="container">
+    <div class="book-contents reference">  
+      <h2>THANI ORUVAN</h2>
+      <br>
+      <h3>AUTHOR</h3>
+      <br>
+      <h4>
+        The plot revolves around an Indian Police Service (IPS) officer who wants to arrest 
+        an affluent scientist who uses secret illegal medical practices for profit. 
+        Thani Oruvan was Raja's original story concept, unlike his previous ventures, which were remakes. 
+        Principal photography commenced on 6 December 2013, with filming taking place in various 
+        locations including Chennai, Bangalore, Hyderabad, Dehradun, and Mussoorie.
+      </h4>
+      <br>
+      <button onclick="deleteButton(event)">DELETE</button>
+    </div>
+  </div>
+
+  <!-- Popup Overlay -->
+  <div class="popupoverlay" id="popupoverlay"></div>
+
+  <!-- Popup Box -->
+  <div class="popupbox" id="popupbox">
+    <h2>ADD REVIEW</h2>
+    <form>
+      <input type="text" placeholder="Movie Name" id="book-title-input">
+      <input type="text" placeholder="Narrator" id="book-author-input">
+      <textarea type="textarea" placeholder="DESCRIPTION" id="book-desc"></textarea>
+      <div class="popup-buttons">
+        <button type="submit" id="add-book">ADD</button>
+        <button type="button" id="cancel-book">CANCEL</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Floating Add Button -->
+  <button class="popupbutton" id="popupbutton">+</button>
+
+  <script src="/JAVA SCRIPT PRACTICE/EMC/MOVIEREV/MOVIEREV.js"></script>
+</body>
+</html>
